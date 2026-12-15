@@ -40,7 +40,7 @@ not set up there yet.
 
 ## Screenshots
 
-All screenshots use demo data for the account **Tarun Talan** (`@tarun_talan`).
+All screenshots use demo data for the account **Txtien-225** (`@Txtien-225`).
 They are rendered from the app's own widgets by the test suite (see
 [Regenerating screenshots](#regenerating-screenshots)).
 
@@ -232,8 +232,8 @@ vital_up/
 ### Setup
 
 ```bash
-git clone https://github.com/TarunTalan/vital_up.git
-cd vital_up
+git clone https://github.com/Txtien-225/TTTT.git
+cd TTTT
 flutter pub get
 
 # Configuration is compiled in with envied
