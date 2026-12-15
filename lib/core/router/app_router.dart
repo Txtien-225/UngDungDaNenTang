@@ -16,6 +16,7 @@ import 'package:vital_up/features/activity_tracking/presentation/pages/activity_
 import 'package:vital_up/features/activity_tracking/presentation/pages/offline_map_picker_page.dart';
 import 'package:vital_up/features/activity_tracking/presentation/pages/offline_maps_page.dart';
 import 'package:vital_up/features/activity_tracking/domain/entities/activity_type.dart';
+import 'package:vital_up/features/simple_workout/presentation/pages/simple_workout_page.dart';
 import 'package:vital_up/features/activity_goals/presentation/pages/activity_goals_page.dart';
 import 'package:vital_up/features/dashboard/presentation/pages/dashboard_page.dart';
 import 'package:vital_up/features/dashboard/presentation/pages/diet_progress_page.dart';
@@ -417,6 +418,12 @@ class AppRouter {
                 : ActivityType.strength,
           ),
         ),
+      ),
+      GoRoute(
+        path: '/simple-workout',
+        name: 'simple-workout',
+        pageBuilder: (context, state) =>
+            AppPage(key: state.pageKey, child: const SimpleWorkoutPage()),
       ),
       GoRoute(
         path: '/food-scan',

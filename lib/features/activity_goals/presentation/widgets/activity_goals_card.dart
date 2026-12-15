@@ -75,6 +75,12 @@ class ActivityGoalsCard extends StatelessWidget {
               filled: true,
               onTap: () => _push(context, 'activity-tracking'),
             ),
+            TrackerQuickAction(
+              label: 'Tập nhanh',
+              icon: Icons.timer_rounded,
+              color: _metric.color,
+              onTap: () => _push(context, 'simple-workout'),
+            ),
             if (headline == null)
               TrackerQuickAction(
                 label: 'Set a goal',
