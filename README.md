@@ -12,7 +12,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=com.vitalup.app)
 [![Website](https://img.shields.io/badge/Web-vitalup.live-0EA5B7?style=flat-square)](https://vitalup.live)
 
-[Screenshots](#screenshots) Â· [Features](#features) Â· [Architecture](#architecture) Â· [Tech stack](#tech-stack) Â· [Getting started](#getting-started) Â· [Testing](#testing)
+[Screenshots](#screenshots) · [Features](#features) · [Architecture](#architecture) · [Tech stack](#tech-stack) · [Getting started](#getting-started) · [Testing](#testing)
 
 </div>
 
@@ -209,16 +209,16 @@ graph TD
 
 ```
 vital_up/
-â”œâ”€â”€ lib/
-â”‚   â”œâ”€â”€ core/          # theme, widgets, routing, DI, database, sync, utilities
-â”‚   â””â”€â”€ features/      # one folder per feature: data / domain / presentation
-â”œâ”€â”€ android/           # native code: widgets, usage stats, UI sounds
-â”œâ”€â”€ supabase/
-â”‚   â”œâ”€â”€ migrations/    # schema, RLS policies, RPCs and cron jobs
-â”‚   â””â”€â”€ functions/     # edge functions (AI, push, email, billing)
-â”œâ”€â”€ test/              # unit, widget, layout and flow tests (mirrors lib/)
-â”œâ”€â”€ website/           # vitalup.live landing page and legal pages
-â””â”€â”€ docs/              # release guide, notes and README screenshots
+├── lib/
+│   ├── core/          # theme, widgets, routing, DI, database, sync, utilities
+│   └── features/      # one folder per feature: data / domain / presentation
+├── android/           # native code: widgets, usage stats, UI sounds
+├── supabase/
+│   ├── migrations/    # schema, RLS policies, RPCs and cron jobs
+│   └── functions/     # edge functions (AI, push, email, billing)
+├── test/              # unit, widget, layout and flow tests (mirrors lib/)
+├── website/           # vitalup.live landing page and legal pages
+└── docs/              # release guide, notes and README screenshots
 ```
 
 ## Getting started
@@ -306,5 +306,4 @@ README_SHOTS=1 flutter test --name readme \
 
 Shots are 412 x 892 dp at 2x. The shared helper is
 [`test/helpers/readme_shots.dart`](test/helpers/readme_shots.dart).
-
 

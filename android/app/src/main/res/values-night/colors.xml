@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home screen widgets, dark theme: VitalUp dark tokens. -->
+    <color name="wg_surface">#FF1C1C1C</color>
+    <color name="wg_tile">#14FFFFFF</color>
+    <color name="wg_border">#26FFFFFF</color>
+    <color name="wg_text">#FFFEFEFE</color>
+    <color name="wg_text_secondary">#FF9E9E9E</color>
+    <color name="wg_track">#26FFFFFF</color>
+    <color name="wg_primary_fill">#2919C3E0</color>
+    <color name="wg_primary_border">#5219C3E0</color>
+</resources>
