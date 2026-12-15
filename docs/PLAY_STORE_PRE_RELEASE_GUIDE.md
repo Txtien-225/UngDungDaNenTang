@@ -1,4 +1,4 @@
-# VitalUp - Play Store Release & CI/CD Guide
+# TTTTup - Play Store Release & CI/CD Guide
 
 This guide covers everything configured for production deployment, CI/CD automation, Shorebird OTA code push, Firebase Analytics, and code obfuscation.
 
@@ -42,7 +42,7 @@ Integrated alongside Firebase Crashlytics & Messaging via `AnalyticsService` (`l
 
 ## 3. Code Obfuscation & Android Production Build
 
-VitalUp employs a two-tier obfuscation and size-reduction strategy:
+TTTTup employs a two-tier obfuscation and size-reduction strategy:
 
 ### A. Dart Bytecode Obfuscation & Symbol Stripping
 Removes all class names, method names, and source identifiers from Dart bytecode:

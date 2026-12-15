@@ -101,7 +101,7 @@ class NotificationsRepositoryImpl implements NotificationsRepository {
     await _community.respondToRequest(
       Friend(
         userId: requester,
-        username: notification.actorUsername ?? 'VitalUp user',
+        username: notification.actorUsername ?? 'TTTTup user',
         avatarUrl: notification.actorAvatarUrl,
         level: 1,
         status: FriendStatus.incoming,

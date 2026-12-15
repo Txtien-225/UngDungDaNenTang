@@ -1,8 +1,8 @@
-# **VitalUp**
+# **TTTTup**
 
 ## **Overview**
 
- VitalUp is a comprehensive health and wellness platform that helps users build sustainable habits through activity tracking, nutrition logging, mindful routines, and personalised coaching. It combines real-time data with manual entries, smart reminders, and an AI-powered health coach to deliver tailored insights and motivation. With features like steps, sleep, hydration, meditation, and calorie tracking integrated into a unified dashboard, users can easily monitor their overall well-being. Streaks, challenges, and community features further encourage consistency, helping users stay engaged and committed to their long-term health goals.
+ TTTTup is a comprehensive health and wellness platform that helps users build sustainable habits through activity tracking, nutrition logging, mindful routines, and personalised coaching. It combines real-time data with manual entries, smart reminders, and an AI-powered health coach to deliver tailored insights and motivation. With features like steps, sleep, hydration, meditation, and calorie tracking integrated into a unified dashboard, users can easily monitor their overall well-being. Streaks, challenges, and community features further encourage consistency, helping users stay engaged and committed to their long-term health goals.
 
 ## **Features**
 

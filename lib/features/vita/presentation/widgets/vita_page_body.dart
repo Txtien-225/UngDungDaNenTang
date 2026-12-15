@@ -26,7 +26,7 @@ class VitaFutureBody<T> extends StatelessWidget {
         if (snapshot.hasError) {
           return LoadErrorView(
             onRetry: onRetry,
-            message: "Vita couldn't load this. Try again.",
+            message: "TTTT couldn't load this. Try again.",
           );
         }
         return const Center(child: VitalUpLoader());

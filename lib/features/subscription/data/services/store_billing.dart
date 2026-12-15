@@ -232,7 +232,7 @@ class RevenueCatBilling implements StoreBilling {
     PurchasesErrorCode.productNotAvailableForPurchaseError => _planGone,
     PurchasesErrorCode.receiptAlreadyInUseError ||
     PurchasesErrorCode.receiptInUseByOtherSubscriberError =>
-      'This plan belongs to another VitalUp account.',
+      'This plan belongs to another TTTTup account.',
     PurchasesErrorCode.storeProblemError =>
       'Google Play had a problem. Try again.',
     _ => "Couldn't complete the purchase. Try again.",

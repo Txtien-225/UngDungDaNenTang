@@ -73,7 +73,7 @@ class ChatComposer extends StatefulWidget {
     required this.onSend,
     this.enabled = true,
     this.locked = false,
-    this.hintText = 'Ask Vita anything',
+    this.hintText = 'Ask TTTT anything',
   });
 
   @override

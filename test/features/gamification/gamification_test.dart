@@ -209,7 +209,7 @@ void main() {
     test('clamps out-of-range levels', () {
       expect(levelTitle(0), 'Starter');
       expect(levelTitle(3), 'Go-Getter');
-      expect(levelTitle(25), 'VitalUp Legend');
+      expect(levelTitle(25), 'TTTTup Legend');
     });
   });
 

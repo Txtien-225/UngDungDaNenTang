@@ -240,7 +240,7 @@ class _TypingBubbleState extends State<TypingBubble>
   Widget build(BuildContext context) {
     final dot = context.vColors.grayText;
     return Semantics(
-      label: 'Vita is typing',
+      label: 'TTTT is typing',
       child: Align(
         alignment: Alignment.centerLeft,
         child: Container(

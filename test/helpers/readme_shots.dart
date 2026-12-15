@@ -4,7 +4,7 @@
 //   README_SHOTS=1 flutter test test/features/dashboard/home_cards_screenshot_test.dart
 //
 // PNGs land in docs/screenshots/ (412 x 892 dp at 2x). The demo user is
-// Tarun Talan (@tarun_talan).
+// a generic sample account.
 
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -24,8 +24,8 @@ final bool readmeShots = Platform.environment['README_SHOTS'] == '1';
 /// A common Android phone (Pixel 7 class), in dp.
 const Size kReadmePhone = Size(412, 892);
 
-const String kDemoName = 'Tarun Talan';
-const String kDemoUsername = 'tarun_talan';
+const String kDemoName = 'TTTT User';
+const String kDemoUsername = 'tttt_user';
 
 /// The dashboard's floating nav bar with [index] selected (mirrors
 /// `_DashboardPageState._items`).

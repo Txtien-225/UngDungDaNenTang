@@ -1,6 +1,6 @@
-# VitalUp Hybrid Backend Architecture Mapping
+# TTTTup Hybrid Backend Architecture Mapping
 
-This document maps all the features of VitalUp to the optimized hybrid backend architecture: **Supabase** (auth, database, file storage), a **Custom Backend** (Spring Boot/Python for payments, wearables, and AI coaching), and **Local Offline Caching** (Isar Database).
+This document maps all the features of TTTTup to the optimized hybrid backend architecture: **Supabase** (auth, database, file storage), a **Custom Backend** (Spring Boot/Python for payments, wearables, and AI coaching), and **Local Offline Caching** (Isar Database).
 
 ---
 

@@ -1,4 +1,4 @@
--- VitalUp Pro (RevenueCat subscriptions).
+-- TTTTup Pro (RevenueCat subscriptions).
 --
 -- 1. subscriptions: where the row came from, whether the plan renews, and
 --    the time of the newest webhook event applied (events can arrive out of

@@ -1,6 +1,6 @@
 // Edge Function to send autonomous emails (OTPs, notifications, announcements) via Resend.
 //
-// Sender: VitalUp <noreply@vitalup.live>
+// Sender: TTTTup <noreply@vitalup.live>
 // Reply-To: support@vitalup.live
 //
 // Dual-mode handler:
@@ -31,9 +31,9 @@ import {
 } from "./templates.ts";
 
 const RESEND_API_KEY = Deno.env.get("RESEND_API_KEY") ?? "";
-const SENDER_EMAIL = "VitalUp <noreply@vitalup.live>";
-const SUPPORT_SENDER = "VitalUp Support <support@vitalup.live>";
-const PRIVACY_SENDER = "VitalUp Privacy Desk <privacy@vitalup.live>";
+const SENDER_EMAIL = "TTTTup <noreply@vitalup.live>";
+const SUPPORT_SENDER = "TTTTup Support <support@vitalup.live>";
+const PRIVACY_SENDER = "TTTTup Privacy Desk <privacy@vitalup.live>";
 const REPLY_TO_EMAIL = "support@vitalup.live";
 
 const PRIVACY_EMAIL = "privacy@vitalup.live";

@@ -1,4 +1,4 @@
--- Supabase Schema for VitalUp
+-- Supabase Schema for TTTTup
 
 -- 1. Create a table for public profiles
 CREATE TABLE public.profiles (

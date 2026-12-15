@@ -46,7 +46,7 @@ export function renderAdminDeletionNotice(d: UserDeletionDetails, deletedAt: Dat
         ["Deleted", formatEmailDate(deletedAt)],
       ]),
     ],
-    reason: "Sent to the VitalUp privacy and support desks.",
+    reason: "Sent to the TTTTup privacy and support desks.",
   });
 }
 
@@ -54,21 +54,21 @@ export function renderAdminDeletionNotice(d: UserDeletionDetails, deletedAt: Dat
 export function renderDeletionConfirmed(d: UserDeletionDetails, deletedAt: Date): { html: string; text: string } {
   const name = d.userName ? `, ${escapeHtml(d.userName)}` : "";
   return renderEmail({
-    preheader: "Your VitalUp account and its data were permanently deleted.",
+    preheader: "Your TTTTup account and its data were permanently deleted.",
     eyebrow: "Account deleted",
     heading: "Your account has been deleted",
-    intro: `As you asked${name}, we permanently deleted the VitalUp account for ${strong(escapeHtml(d.userEmail))} on ${formatEmailDate(deletedAt)}.`,
+    intro: `As you asked${name}, we permanently deleted the TTTTup account for ${strong(escapeHtml(d.userEmail))} on ${formatEmailDate(deletedAt)}.`,
     blocks: [
       block.list([
         "Profile and sign-in details",
         "Water, sleep, meal, weight and mood logs",
         "Workouts and GPS routes",
-        "Vita chats, diet plans and Arena progress",
+        "TTTT chats, diet plans and Arena progress",
         "Photos and other uploaded files",
       ], "What we deleted"),
       block.note(`${strong("Have a subscription?")} Deleting your account doesn't cancel it. Cancel it in the Play Store.`),
     ],
     closing: `Didn't do this? Write to ${link(PRIVACY_EMAIL, `mailto:${PRIVACY_EMAIL}`)} right away.`,
-    reason: "You received this because your VitalUp account was deleted.",
+    reason: "You received this because your TTTTup account was deleted.",
   });
 }

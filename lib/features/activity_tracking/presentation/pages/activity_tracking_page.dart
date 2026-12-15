@@ -411,7 +411,7 @@ class _ActivityTrackingViewState extends State<_ActivityTrackingView> {
     onceKey: onceKey,
     title: 'Map your workout',
     message:
-        'VitalUp follows your route while you track, so your distance '
+        'TTTTup follows your route while you track, so your distance '
         'and pace are right.',
   );
 

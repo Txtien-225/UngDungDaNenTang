@@ -345,7 +345,7 @@ Future<void> initDependencies() async {
     ),
   );
 
-  // VitalUp Pro: one app-wide cubit (provided in main.dart) that follows
+  // TTTTup Pro: one app-wide cubit (provided in main.dart) that follows
   // the signed-in user.
   sl.registerLazySingleton<StoreBilling>(
     () => RevenueCatBilling(apiKey: Env.revenueCatGoogleApiKey),

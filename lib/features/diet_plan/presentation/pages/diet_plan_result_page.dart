@@ -79,12 +79,12 @@ class _DietPlanResultPageState extends State<DietPlanResultPage> {
           multiline: true,
         );
         if (instructions == null) {
-          _cubit.showError('Tell Vita what to change, then try again.');
+          _cubit.showError('Tell TTTT what to change, then try again.');
           return;
         }
         if (base == null) {
           _cubit.showError(
-            'Create a diet plan first, then ask Vita to tweak it.',
+            'Create a diet plan first, then ask TTTT to tweak it.',
           );
           return;
         }
@@ -389,7 +389,7 @@ class _DietPlanResultPageState extends State<DietPlanResultPage> {
             const SizedBox(width: AppDimens.cardGap),
             Expanded(
               child: AppSecondaryButton(
-                label: 'Tweak with Vita',
+                label: 'Tweak with TTTT',
                 onTap: () => _tweakWithVita(plan),
               ),
             ),

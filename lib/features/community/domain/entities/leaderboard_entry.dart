@@ -35,7 +35,7 @@ class LeaderboardEntry extends Equatable {
       LeaderboardEntry(
         rank: (json['rank'] as num?)?.toInt(),
         userId: json['user_id'] as String,
-        username: json['username'] as String? ?? 'VitalUp user',
+        username: json['username'] as String? ?? 'TTTTup user',
         displayName:
             json['display_name'] as String? ?? json['full_name'] as String?,
         avatarUrl: json['avatar_url'] as String?,

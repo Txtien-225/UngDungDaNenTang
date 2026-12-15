@@ -13,7 +13,7 @@
 // plan) built by the app. Numbers are computed on the device; the model only
 // writes coaching text, so it must never invent figures beyond the snapshot.
 //
-// Vita answers health, wellbeing and VitalUp questions only (guard.ts).
+// Vita answers health, wellbeing and TTTTup questions only (guard.ts).
 // Obvious jailbreaks and coding jobs get SCOPE_REFUSAL without a model call
 // (not counted against the daily quota); anything the model marks off topic
 // gets the same text. A chat only counts when the user gets a real answer:
@@ -134,7 +134,7 @@ serve(async (req) => {
     const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
     if (!url || !serviceKey) {
       console.error("vita-chat: SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not set");
-      return json({ error: "Vita is not available right now." }, 500);
+      return json({ error: "TTTT is not available right now." }, 500);
     }
     // Service-role client, used both to validate the caller's JWT and for the
     // quota RPCs. Passing the token to getUser() explicitly (same as
@@ -190,7 +190,7 @@ serve(async (req) => {
     const quota = await consumeDailyQuota(client, user.id, feature, limit, proLimit);
     if (!quota.allowed) {
       return json(
-        { error: "Daily Vita limit reached", code: "daily_limit", limit: quota.limit, ...quotaUpgradeInfo(quota) },
+        { error: "Daily TTTT limit reached", code: "daily_limit", limit: quota.limit, ...quotaUpgradeInfo(quota) },
         429,
       );
     }
@@ -225,7 +225,9 @@ serve(async (req) => {
           system,
           turns,
           models: geminiModels,
-          signal: AbortSignal.timeout(20000),
+          // Gemini may take longer to generate a first reply for a new
+          // project/key. Keep the request below the client's function timeout.
+          signal: AbortSignal.timeout(40000),
           json: true,
           temperature: 0.6,
           maxOutputTokens: 1024,
@@ -274,7 +276,7 @@ serve(async (req) => {
     } catch (e) {
       console.error(`vita-chat ${mode} failed:`, e, raw.slice(0, 300));
       await refund();
-      return json({ error: "Vita couldn't respond right now." }, 502);
+      return json({ error: "TTTT couldn't respond right now." }, 502);
     }
   } catch (error) {
     return handleError(error, "vita-chat", corsHeaders);

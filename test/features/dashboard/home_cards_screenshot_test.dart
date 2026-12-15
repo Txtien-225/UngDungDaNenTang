@@ -300,9 +300,9 @@ class _Scenario {
     this.profile = const ProfileLoaded(
       ProfileEntity(
         id: 'u1',
-        username: 'tarun_talan',
+        username: 'tttt_user',
         email: '',
-        fullName: 'Tarun Talan',
+        fullName: 'TTTT User',
       ),
     ),
   });

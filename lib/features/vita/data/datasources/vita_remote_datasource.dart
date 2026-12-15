@@ -18,7 +18,7 @@ class VitaRemoteDataSource {
   final AiQuotaService? _quota;
 
   static const _function = 'vita-chat';
-  static const _timeout = Duration(seconds: 45);
+  static const _timeout = Duration(seconds: 60);
   static const _refreshTimeout = Duration(seconds: 15);
 
   /// Last N turns sent as context (the server caps this too).

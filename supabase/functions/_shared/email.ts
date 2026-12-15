@@ -1,4 +1,4 @@
-// One layout for every VitalUp email (auth codes, support, account
+// One layout for every TTTTup email (auth codes, support, account
 // deletion), so they all look like the app and like each other.
 //
 // Built for email clients, not browsers: tables for layout, inline styles,
@@ -314,9 +314,9 @@ ${b.html}
                 <table role="presentation" border="0" cellpadding="0" cellspacing="0">
                   <tr>
                     <td valign="middle" style="padding-right:10px;">
-                      <img src="${LOGO_URL}" width="40" height="40" alt="VitalUp" style="display:block; width:40px; height:40px; border-radius:11px; border:1px solid ${LIGHT.line};">
+                      <img src="${LOGO_URL}" width="40" height="40" alt="TTTTup" style="display:block; width:40px; height:40px; border-radius:11px; border:1px solid ${LIGHT.line};">
                     </td>
-                    <td valign="middle" class="t-text" style="font-family:${FONT}; font-size:22px; line-height:28px; font-weight:800; letter-spacing:-0.3px; color:${LIGHT.text};">VitalUp</td>
+                    <td valign="middle" class="t-text" style="font-family:${FONT}; font-size:22px; line-height:28px; font-weight:800; letter-spacing:-0.3px; color:${LIGHT.text};">TTTTup</td>
                   </tr>
                 </table>
               </a>
@@ -353,7 +353,7 @@ ${content.closing ? `                <tr>
                 &nbsp;&middot;&nbsp;
                 <a href="mailto:${SUPPORT_EMAIL}" class="t-muted" style="color:${LIGHT.muted}; text-decoration:underline;">Support</a>
               </div>
-              <div class="t-muted" style="color:${LIGHT.muted}; padding-top:8px;">&copy; ${year} VitalUp</div>
+              <div class="t-muted" style="color:${LIGHT.muted}; padding-top:8px;">&copy; ${year} TTTTup</div>
             </td>
           </tr>
         </table>
@@ -374,7 +374,7 @@ ${content.closing ? `                <tr>
     "",
     "--",
     content.reason,
-    `VitalUp · ${SITE} · ${SUPPORT_EMAIL}`,
+    `TTTTup · ${SITE} · ${SUPPORT_EMAIL}`,
   ]
     .filter((line, i) => i > 0 || line)
     .join("\n");
@@ -404,44 +404,44 @@ interface AuthCopy {
 
 const AUTH_COPY: Record<AuthEmailKind, AuthCopy> = {
   signup: {
-    subject: (c) => `${c} is your VitalUp code`,
+    subject: (c) => `${c} is your TTTTup code`,
     eyebrow: "Confirm your email",
-    heading: "Welcome to VitalUp",
+    heading: "Welcome to TTTTup",
     intro: "Enter this code in the app to confirm your email and finish signing up.",
     closing: "Didn't sign up? You can ignore this email. No account is made without the code.",
   },
   recovery: {
-    subject: (c) => `${c} is your VitalUp password reset code`,
+    subject: (c) => `${c} is your TTTTup password reset code`,
     eyebrow: "Password reset",
     heading: "Reset your password",
     intro: "Enter this code in the app to choose a new password.",
     closing: "Didn't ask for this? You can ignore this email. Your password stays the same.",
   },
   magiclink: {
-    subject: (c) => `${c} is your VitalUp sign-in code`,
+    subject: (c) => `${c} is your TTTTup sign-in code`,
     eyebrow: "Sign in",
     heading: "Your sign-in code",
     intro: "Enter this code in the app to sign in.",
     closing: "Didn't try to sign in? You can ignore this email. Your account is safe.",
   },
   email_change: {
-    subject: (c) => `${c} is your VitalUp email change code`,
+    subject: (c) => `${c} is your TTTTup email change code`,
     eyebrow: "Email change",
     heading: "Confirm your new email",
     intro: "Enter this code in the app to confirm the change.",
     closing: `Didn't ask for this? Write to ${link(SUPPORT_EMAIL, `mailto:${SUPPORT_EMAIL}`)} and we'll secure your account.`,
   },
   reauthentication: {
-    subject: (c) => `${c} is your VitalUp confirmation code`,
+    subject: (c) => `${c} is your TTTTup confirmation code`,
     eyebrow: "Security check",
     heading: "Confirm it's you",
     intro: "Enter this code in the app to continue.",
     closing: `Didn't ask for this? Change your password and write to ${link(SUPPORT_EMAIL, `mailto:${SUPPORT_EMAIL}`)}.`,
   },
   invite: {
-    subject: () => "You're invited to VitalUp",
+    subject: () => "You're invited to TTTTup",
     eyebrow: "Invitation",
-    heading: "You're invited to VitalUp",
+    heading: "You're invited to TTTTup",
     intro: "Enter this code in the app to accept your invitation.",
     closing: "Not expecting this? You can ignore this email.",
   },
@@ -482,7 +482,7 @@ export function renderAuthEmail(
     intro: options.intro ?? copy.intro,
     blocks: [block.code(code), ...(options.extra ?? [])],
     closing: copy.closing,
-    reason: "You received this because this address was entered in VitalUp.",
+    reason: "You received this because this address was entered in TTTTup.",
   });
   return { subject: copy.subject(code), html, text };
 }

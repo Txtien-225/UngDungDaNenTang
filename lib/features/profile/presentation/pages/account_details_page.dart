@@ -36,7 +36,7 @@ class AccountDetailsPage extends StatelessWidget {
     final cubit = context.read<ProfileCubit>();
     final header = const AppPageHeader(
       title: 'Account details',
-      subtitle: 'How you appear in VitalUp',
+      subtitle: 'How you appear in TTTTup',
     );
     return BlocBuilder<ProfileCubit, ProfileState>(
       // Swap between the loader and the form only when a profile appears or

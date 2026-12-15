@@ -1,4 +1,4 @@
-// Refreshes the caller's VitalUp Pro status from RevenueCat right after a
+// Refreshes the caller's TTTTup Pro status from RevenueCat right after a
 // purchase or restore, so the server (AI quotas) agrees with the app without
 // waiting for the webhook.
 //

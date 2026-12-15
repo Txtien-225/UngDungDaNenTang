@@ -29,6 +29,12 @@ subprojects {
 subprojects {
     afterEvaluate {
         plugins.withId("com.android.library") {
+            if (project.name == "camera_android_camerax") {
+                project.dependencies.add(
+                    "implementation",
+                    "androidx.concurrent:concurrent-futures:1.2.0",
+                )
+            }
             extensions.configure<com.android.build.api.dsl.LibraryExtension>("android") {
                 compileSdk = 36
                 if (namespace == null) {

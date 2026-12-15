@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="website/assets/logo-mark.svg" width="72" alt="VitalUp logo"/>
+<img src="website/assets/logo-mark.svg" width="72" alt="TTTTup logo"/>
 
-# VitalUp
+# TTTTup
 
 **One calm place for your daily health: activity, nutrition, water, sleep, mood and weight, with an AI coach and a friendly Arena.**
 
@@ -12,7 +12,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://play.google.com/store/apps/details?id=com.vitalup.app)
 [![Website](https://img.shields.io/badge/Web-vitalup.live-0EA5B7?style=flat-square)](https://vitalup.live)
 
-[Screenshots](#screenshots) · [Features](#features) · [Architecture](#architecture) · [Tech stack](#tech-stack) · [Getting started](#getting-started) · [Testing](#testing)
+[Features](#features) · [Architecture](#architecture) · [Tech stack](#tech-stack) · [Getting started](#getting-started) · [Testing](#testing)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ## Overview
 
-VitalUp is a Flutter health app built offline first. Everything you log is
+TTTTup is a Flutter health app built offline first. Everything you log is
 saved on the device straight away and synced to Supabase when a connection is
 available, so the app works the same on a plane, on a trail or in a basement
 gym.
@@ -37,91 +37,6 @@ gym.
 Android is the primary platform (home screen widgets, Health Connect, push and
 Crashlytics). The iOS project builds in CI; widgets, push and Crashlytics are
 not set up there yet.
-
-## Screenshots
-
-All screenshots use demo data for the account **Txtien-225** (`@Txtien-225`).
-They are rendered from the app's own widgets by the test suite (see
-[Regenerating screenshots](#regenerating-screenshots)).
-
-### Home
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/home.jpg" width="240" alt="Home, light theme"/></td>
-    <td align="center"><img src="docs/screenshots/home_dark.jpg" width="240" alt="Home, dark theme"/></td>
-    <td align="center"><img src="docs/screenshots/water.png" width="240" alt="Water detail page"/></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Today</b><br/>Steps, calories, water and sleep at a glance</sub></td>
-    <td align="center"><sub><b>Dark theme</b><br/>Every screen follows the system theme</sub></td>
-    <td align="center"><sub><b>Tracker detail</b><br/>Goal, 7 and 30 day trends, insights, history</sub></td>
-  </tr>
-</table>
-
-### Logging
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/sleep_sheet.jpg" width="240" alt="Log sleep sheet"/></td>
-    <td align="center"><img src="docs/screenshots/weight_sheet.jpg" width="240" alt="Log weight sheet"/></td>
-    <td align="center"><img src="docs/screenshots/meal_history.png" width="240" alt="Meal history"/></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Sleep</b><br/>Drag bedtime and wake-up on a 24-hour dial</sub></td>
-    <td align="center"><sub><b>Weight</b><br/>Ruler with haptic ticks and goal progress</sub></td>
-    <td align="center"><sub><b>Meal history</b><br/>Scanned meals with calories and macros per day</sub></td>
-  </tr>
-</table>
-
-### Vita, the AI coach
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/vita.png" width="240" alt="Vita tab"/></td>
-    <td align="center"><img src="docs/screenshots/vita_chat.png" width="240" alt="Chat with Vita"/></td>
-    <td align="center"><img src="docs/screenshots/vita_analysis.png" width="240" alt="Health analysis"/></td>
-    <td align="center"><img src="docs/screenshots/vita_diet_plan.png" width="240" alt="Diet plan"/></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Vita</b><br/>Chat, diet plan, analysis, stress guide</sub></td>
-    <td align="center"><sub><b>Chat</b><br/>Answers grounded in your own logs</sub></td>
-    <td align="center"><sub><b>Health analysis</b><br/>Diet, sleep and activity in plain words</sub></td>
-    <td align="center"><sub><b>Diet plan</b><br/>AI meal plan with swappable dishes</sub></td>
-  </tr>
-</table>
-
-### Arena
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/arena.png" width="240" alt="Arena hub"/></td>
-    <td align="center"><img src="docs/screenshots/leaderboard.png" width="240" alt="Leaderboard"/></td>
-    <td align="center"><img src="docs/screenshots/challenges.png" width="240" alt="Challenges"/></td>
-    <td align="center"><img src="docs/screenshots/achievements.png" width="240" alt="Achievements"/></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Arena</b><br/>Level, streak, challenges and friends</sub></td>
-    <td align="center"><sub><b>Leaderboards</b><br/>Global, city and interest communities</sub></td>
-    <td align="center"><sub><b>Challenges</b><br/>1 to 14 day challenges with friends</sub></td>
-    <td align="center"><sub><b>Achievements</b><br/>32 badges and community awards</sub></td>
-  </tr>
-</table>
-
-### Onboarding and Pro
-
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/onboarding.png" width="240" alt="Onboarding weight step"/></td>
-    <td align="center"><img src="docs/screenshots/onboarding_done.png" width="240" alt="Onboarding complete"/></td>
-    <td align="center"><img src="docs/screenshots/pro.png" width="240" alt="VitalUp Pro"/></td>
-  </tr>
-  <tr>
-    <td align="center"><sub><b>Onboarding</b><br/>Seven short steps, any of them skippable</sub></td>
-    <td align="center"><sub><b>Starting goals</b><br/>Calculated from your answers</sub></td>
-    <td align="center"><sub><b>VitalUp Pro</b><br/>Higher daily AI limits; tracking stays free</sub></td>
-  </tr>
-</table>
 
 ## Features
 
@@ -253,7 +168,7 @@ regenerate the config, so the app would keep the old values.
 | `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY` | Supabase project |
 | `MAPBOX_ACCESS_TOKEN` | Workout maps and offline areas |
 | `GOOGLE_WEB_CLIENT_ID` | Google sign-in |
-| `REVENUECAT_GOOGLE_API_KEY` | Optional; enables VitalUp Pro purchases |
+| `REVENUECAT_GOOGLE_API_KEY` | Optional; enables TTTTup Pro purchases |
 
 ### Backend
 
@@ -286,24 +201,4 @@ The suite covers domain rules, repositories, sync against a fake Supabase
 backend, Drift schema migrations and multi-device flows. Layout tests render
 key screens on 360 to 800 dp screens at text sizes up to 1.5x, in light and
 dark themes, and fail on any overflow or cut-off text.
-
-### Regenerating screenshots
-
-The images in [`docs/screenshots/`](docs/screenshots/) come from the widget
-tests, so they always match the current UI. To refresh them:
-
-```bash
-README_SHOTS=1 flutter test --name readme \
-  test/features/dashboard/home_cards_screenshot_test.dart \
-  test/features/dashboard/tracker_detail_layout_test.dart \
-  test/features/dashboard/log_sheets_screenshot_test.dart \
-  test/features/food_scanner/meal_log_history_states_test.dart \
-  test/features/vita/vita_pages_test.dart \
-  test/features/community/arena_pages_layout_test.dart \
-  test/features/onboarding/onboarding_flow_test.dart \
-  test/features/subscription/subscription_test.dart
-```
-
-Shots are 412 x 892 dp at 2x. The shared helper is
-[`test/helpers/readme_shots.dart`](test/helpers/readme_shots.dart).
 

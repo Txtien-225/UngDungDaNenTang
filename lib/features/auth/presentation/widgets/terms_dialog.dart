@@ -19,18 +19,18 @@ class TermsAndConditionsDialog extends StatelessWidget {
   });
 
   static const List<String> _terms = [
-    'VitalUp is designed to support general health, wellness, and activity tracking, not medical care.',
+    'TTTTup is designed to support general health, wellness, and activity tracking, not medical care.',
     'The app does not replace professional medical advice, diagnosis, or treatment.',
     'Always consult a qualified healthcare provider before making health or fitness decisions.',
-    'You must be legally eligible to use VitalUp and provide accurate, current information.',
+    'You must be legally eligible to use TTTTup and provide accurate, current information.',
     'You are responsible for safeguarding your account and all activity under it.',
     'Health data you enter is used to personalize insights and improve your experience.',
-    'VitalUp is not liable for any loss or damages arising from use of the app.',
-    'You retain ownership of your data while granting VitalUp permission to process it.',
+    'TTTTup is not liable for any loss or damages arising from use of the app.',
+    'You retain ownership of your data while granting TTTTup permission to process it.',
     'Data is handled in accordance with our Privacy Policy and applicable laws.',
-    'VitalUp may update features or suspend access for misuse or policy violations.',
+    'TTTTup may update features or suspend access for misuse or policy violations.',
     'The app is provided "as is" without guarantees of accuracy or availability.',
-    'VitalUp provides wellness insights based on user-submitted data and does not guarantee accuracy or outcomes.',
+    'TTTTup provides wellness insights based on user-submitted data and does not guarantee accuracy or outcomes.',
     'The app\'s features may evolve, be modified, or discontinued without prior notice.',
     'Users may not copy, distribute, or exploit any part of the app without written consent.',
   ];

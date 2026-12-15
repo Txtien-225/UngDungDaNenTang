@@ -1,4 +1,4 @@
-// VitalUp website: theme, navigation, scroll effects. No dependencies.
+// TTTTup website: theme, navigation, scroll effects. No dependencies.
 (function () {
   'use strict';
   var root = document.documentElement;

@@ -122,7 +122,7 @@ class _ActivityGoalsView extends StatelessWidget {
                         child: AppInfoNote(
                           message:
                               'Steps come from workouts tracked in '
-                              'VitalUp. Connect Health in Vita to count all '
+                              'TTTTup. Connect Health in TTTT to count all '
                               'your daily steps.',
                         ),
                       ),

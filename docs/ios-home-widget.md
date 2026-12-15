@@ -43,7 +43,7 @@ How it fits together:
   route on top of Home (Back returns Home), or holds it until Home shows on a
   cold start.
 - **Theme.** Colours come from `res/values/colors.xml` and
-  `res/values-night/colors.xml` (VitalUp tokens), so widgets follow the
+  `res/values-night/colors.xml` (TTTTup tokens), so widgets follow the
   phone's light or dark setting. Text uses Nunito from `res/font` (on iOS use the system rounded font or bundle Nunito).
 
 ### Saved keys
