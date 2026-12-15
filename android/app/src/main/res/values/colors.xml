@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+
+    <!-- Home screen widgets: TTTTup tokens from lib/core/theme/app_colors.dart.
+         Dark values live in values-night/colors.xml. -->
+    <color name="wg_surface">#FFFEFEFE</color>
+    <color name="wg_tile">#21BABABA</color>
+    <color name="wg_border">#45BABABA</color>
+    <color name="wg_text">#FF1C1C1C</color>
+    <color name="wg_text_secondary">#FF757575</color>
+    <color name="wg_track">#33BABABA</color>
+    <color name="wg_primary">#FF19C3E0</color>
+    <color name="wg_primary_fill">#2119C3E0</color>
+    <color name="wg_primary_border">#4519C3E0</color>
+    <color name="wg_on_primary">#FF0C0C0C</color>
+    <color name="wg_activity">#FFFF7043</color>
+    <color name="wg_water">#FF42A5F5</color>
+    <color name="wg_sleep">#FF7C83FD</color>
+    <color name="wg_mood">#FF26C6A6</color>
+    <color name="wg_weight">#FF0F7586</color>
+    <color name="wg_mood_1">#FF26C6A6</color>
+    <color name="wg_mood_2">#FF8BD46E</color>
+    <color name="wg_mood_3">#FFFFC54D</color>
+    <color name="wg_mood_4">#FFFF9248</color>
+    <color name="wg_mood_5">#FFF25F5C</color>
+</resources>
