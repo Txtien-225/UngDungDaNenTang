@@ -290,11 +290,13 @@ serve(async (req) => {
     Before responding, verify every food item complies with dietary type, allergies, avoid list, and meal timing.
     If any item violates these rules, regenerate internally before producing JSON.`;
 
-    const geminiKey = Deno.env.get("FOOD_RECOMMEND_GEMINI_API_KEY");
+    // Use the dedicated food recommendation key when configured; otherwise
+    // share the already-configured Vita Gemini key for a new Supabase project.
+    const geminiKey = Deno.env.get("FOOD_RECOMMEND_GEMINI_API_KEY") ?? Deno.env.get("VITA_GEMINI_API_KEY");
     const groqKey = Deno.env.get("FOOD_RECOMMEND_GROQ_API_KEY");
     // Model lists self-heal when a model is retired (see _shared/llm.ts) and
     // can be overridden without a deploy via these secrets.
-    const geminiModels = envList("DIET_PLAN_GEMINI_MODELS", GEMINI_DEFAULT_MODELS);
+    const geminiModels = envList("DIET_PLAN_GEMINI_MODELS", envList("VITA_GEMINI_MODELS", GEMINI_DEFAULT_MODELS));
     const groqModels = envList("DIET_PLAN_GROQ_MODELS", ["llama-3.3-70b-versatile", "openai/gpt-oss-120b"]);
     const allergiesList = allergyList(preferences.allergies);
     let resultJson: (ReturnType<typeof normalizePlan> & { approximate?: boolean }) | null = null;
