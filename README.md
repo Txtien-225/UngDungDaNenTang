@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="website/assets/logo-mark.svg" width="72" alt="TTTTup logo"/>
+<img src="assets/icons/app/app_icon.svg" width="72" alt="TTTTup logo"/>
 
 # TTTTup
 
@@ -132,7 +132,6 @@ vital_up/
 │   ├── migrations/    # schema, RLS policies, RPCs and cron jobs
 │   └── functions/     # edge functions (AI, push, email, billing)
 ├── test/              # unit, widget, layout and flow tests (mirrors lib/)
-├── website/           # vitalup.live landing page and legal pages
 └── docs/              # release guide, notes and README screenshots
 ```
 
